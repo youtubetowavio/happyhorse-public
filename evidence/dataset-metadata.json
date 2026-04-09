@@ -1,0 +1,157 @@
+{
+  "title": "HappyHorse Public Evidence Pack v1",
+  "subtitle": "Repo-authored evidence tables for trust-first AI page review",
+  "description": "This dataset packages a small repo-authored evidence pack for reviewing a thinly documented AI product page. It keeps confirmed, claimed, and unclear statements separate instead of turning repeated public claims into assumed facts. The current case study is HappyHorse. This is not an official HappyHorse release or model dump. It is a structured review pack for a companion analysis notebook.",
+  "id": "ethanjamesparker/happyhorse-public-evidence-pack-v1",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "resources": [
+    {
+      "path": "evidence_log.csv",
+      "description": "Row-level public evidence log with confirmed, claimed, and unclear buckets.",
+      "schema": {
+        "fields": [
+          {
+            "name": "record_id",
+            "title": "Stable row identifier",
+            "type": "id"
+          },
+          {
+            "name": "source_id",
+            "title": "Source identifier linked to source_index.csv",
+            "type": "string"
+          },
+          {
+            "name": "subject",
+            "title": "Primary subject under review",
+            "type": "string"
+          },
+          {
+            "name": "claim_area",
+            "title": "Claim area or review dimension",
+            "type": "string"
+          },
+          {
+            "name": "bucket",
+            "title": "Evidence bucket label",
+            "type": "string"
+          },
+          {
+            "name": "statement_summary",
+            "title": "Short summary of the reviewed statement",
+            "type": "string"
+          },
+          {
+            "name": "observed_on",
+            "title": "Review date",
+            "type": "datetime"
+          },
+          {
+            "name": "support_notes",
+            "title": "Support note for the classification",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "path": "source_index.csv",
+      "description": "Source registry with public URLs or repo-relative references and access notes.",
+      "schema": {
+        "fields": [
+          {
+            "name": "source_id",
+            "title": "Stable source identifier",
+            "type": "id"
+          },
+          {
+            "name": "source_label",
+            "title": "Human-readable source label",
+            "type": "string"
+          },
+          {
+            "name": "source_url",
+            "title": "URL or repo-relative reference",
+            "type": "string"
+          },
+          {
+            "name": "source_type",
+            "title": "Source category",
+            "type": "string"
+          },
+          {
+            "name": "access_status",
+            "title": "Observed access state during review",
+            "type": "string"
+          },
+          {
+            "name": "notes",
+            "title": "Short source note",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "path": "comparison_matrix.csv",
+      "description": "Focused comparison rows for selected public-evidence dimensions.",
+      "schema": {
+        "fields": [
+          {
+            "name": "row_id",
+            "title": "Stable comparison row identifier",
+            "type": "id"
+          },
+          {
+            "name": "subject",
+            "title": "Primary subject",
+            "type": "string"
+          },
+          {
+            "name": "comparison_target",
+            "title": "Comparison target",
+            "type": "string"
+          },
+          {
+            "name": "dimension",
+            "title": "Dimension being compared",
+            "type": "string"
+          },
+          {
+            "name": "bucket",
+            "title": "Evidence bucket label",
+            "type": "string"
+          },
+          {
+            "name": "observed_public_evidence",
+            "title": "Observed public-evidence summary",
+            "type": "string"
+          },
+          {
+            "name": "notes",
+            "title": "Short interpretation note",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "path": "methodology.md",
+      "description": "Method note for the evidence-bucket workflow."
+    },
+    {
+      "path": "LICENSE.md",
+      "description": "License and provenance note for repo-authored files."
+    }
+  ],
+  "keywords": [
+    "generative-ai",
+    "ai-video",
+    "documentation",
+    "trust",
+    "research"
+  ]
+}

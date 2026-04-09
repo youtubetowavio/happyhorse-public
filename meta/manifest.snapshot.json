@@ -1,0 +1,64 @@
+{
+  "release": {
+    "version": "0.1.0",
+    "date": "2026-04-09",
+    "title": "HappyHorse public evidence bundle",
+    "bundle_name": "happyhorse-public-evidence-pack-v1.zip"
+  },
+  "source_repo": {
+    "owner": "werdedeage",
+    "name": "happyhorsevideo",
+    "visibility": "private"
+  },
+  "public_repo": {
+    "owner": "youtubetowavio",
+    "name": "happyhorse-public",
+    "branch": "main"
+  },
+  "site": {
+    "primary_url": "https://happy-horse-video.com"
+  },
+  "published_links": {
+    "kaggle_dataset": "https://www.kaggle.com/datasets/ethanjamesparker/happyhorse-public-evidence-pack-v1",
+    "kaggle_notebook": "https://www.kaggle.com/code/ethanjamesparker/how-i-label-underdocumented-ai-product-claims",
+    "hashnode_article": "",
+    "quora_answer": "https://www.quora.com/How-do-you-evaluate-vendor-products/answer/Ethan-Cole-339",
+    "tumblr_post": "",
+    "x_post": "",
+    "patreon_post": ""
+  },
+  "artifacts": [
+    {
+      "source": "surfaces/kaggle/2026-04-08-happyhorse-video-site-launch/dataset/dataset-metadata.json",
+      "destination": "evidence/dataset-metadata.json"
+    },
+    {
+      "source": "surfaces/kaggle/2026-04-08-happyhorse-video-site-launch/dataset/evidence_log.csv",
+      "destination": "evidence/evidence_log.csv"
+    },
+    {
+      "source": "surfaces/kaggle/2026-04-08-happyhorse-video-site-launch/dataset/source_index.csv",
+      "destination": "evidence/source_index.csv"
+    },
+    {
+      "source": "surfaces/kaggle/2026-04-08-happyhorse-video-site-launch/dataset/comparison_matrix.csv",
+      "destination": "evidence/comparison_matrix.csv"
+    },
+    {
+      "source": "surfaces/kaggle/2026-04-08-happyhorse-video-site-launch/dataset/methodology.md",
+      "destination": "evidence/methodology.md"
+    },
+    {
+      "source": "surfaces/kaggle/2026-04-08-happyhorse-video-site-launch/dataset/LICENSE.md",
+      "destination": "evidence/LICENSE.md"
+    },
+    {
+      "source": "surfaces/kaggle/2026-04-08-happyhorse-video-site-launch/notebook/happyhorse_trust_review.ipynb",
+      "destination": "notebook/happyhorse_trust_review.ipynb"
+    },
+    {
+      "source": "surfaces/kaggle/2026-04-08-happyhorse-video-site-launch/assets/cover-kaggle-v1.png",
+      "destination": "assets/cover-kaggle-v1.png"
+    }
+  ]
+}

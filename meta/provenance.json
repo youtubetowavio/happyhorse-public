@@ -1,0 +1,19 @@
+{
+  "build_time_utc": "2026-04-09T09:20:51Z",
+  "source_commit": "c430a71aaef208f70284a1e0aa902b90b97179c0",
+  "source_remote": "git@github.com:werdedeage/happyhorsevideo.git",
+  "source_repository": {
+    "owner": "werdedeage",
+    "name": "happyhorsevideo",
+    "visibility": "private"
+  },
+  "release": {
+    "version": "0.1.0",
+    "date": "2026-04-09",
+    "title": "HappyHorse public evidence bundle"
+  },
+  "public_repository": {
+    "owner": "youtubetowavio",
+    "name": "happyhorse-public"
+  }
+}

@@ -1,0 +1,11 @@
+record_id,source_id,subject,claim_area,bucket,statement_summary,observed_on,support_notes
+ev-001,repo-site,HappyHorse,site-presence,confirmed,Public explainer exists at happy-horse-video.com,2026-04-08,Reviewed directly from the published site
+ev-002,repo-home-view,HappyHorse,page-structure,confirmed,Current MVP includes demo-ready showcase sections,2026-04-08,Support comes from the local page structure and matching public site sections
+ev-003,repo-home-view,HappyHorse,comparison,confirmed,Homepage includes a Seedance 2.0 comparison section,2026-04-08,Confirmed from the current site structure
+ev-004,repo-site,HappyHorse,waitlist,confirmed,Current waitlist is free,2026-04-08,Observed on the public explainer site
+ev-005,external-landing-pages,HappyHorse,capabilities,claimed,External pages describe HappyHorse as text-to-video,2026-04-08,Repeated public claim not treated here as verified fact
+ev-006,external-landing-pages,HappyHorse,capabilities,claimed,External pages describe HappyHorse as image-to-video,2026-04-08,Repeated public claim not treated here as verified fact
+ev-007,external-landing-pages,HappyHorse,license-and-usage,claimed,Some external pages describe HappyHorse as open source or commercially usable,2026-04-08,Claim remains labeled because the current repo does not verify it
+ev-008,external-linked-assets,HappyHorse,ownership,unclear,Official project owner remains unresolved in the current public record,2026-04-08,Current evidence pack does not establish an official operator
+ev-009,external-linked-assets,HappyHorse,asset-availability,unclear,Linked GitHub and Hugging Face destinations were not publicly available during review,2026-04-08,Availability gap remains unresolved
+ev-010,external-landing-pages,HappyHorse,spec-consistency,unclear,Public sources disagree on language count output resolution and feature scope,2026-04-08,Conflicting claims are preserved as unresolved

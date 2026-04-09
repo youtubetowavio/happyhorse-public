@@ -1,0 +1,6 @@
+source_id,source_label,source_url,source_type,access_status,notes
+repo-site,Happy Horse public explainer homepage,https://happy-horse-video.com/,public-site,public,Independent explainer and landing page reviewed from the published site
+repo-readme,Repository README,repo-relative:README.md,repo-local,private-repo-context,Used as local implementation context for the evidence pack
+repo-home-view,Home page view component,repo-relative:app/home/components/home-page-view.tsx,repo-local,private-repo-context,Used as local source for sections and comparison structure
+external-landing-pages,Repeated external HappyHorse landing pages,multi-source:external-happyhorse-pages,public-web,reviewed-manually,Used only for claimed capability summaries
+external-linked-assets,Linked GitHub and Hugging Face destinations,multi-source:linked-public-assets,public-web,not-publicly-available-during-review,Used for unresolved availability checks

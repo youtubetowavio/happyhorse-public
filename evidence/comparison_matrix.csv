@@ -1,0 +1,4 @@
+row_id,subject,comparison_target,dimension,bucket,observed_public_evidence,notes
+cmp-001,HappyHorse,Seedance 2.0,public-comparison-section,confirmed,The explainer site includes a public-information comparison section against Seedance 2.0,Confirms the presence of a comparison section not product superiority
+cmp-002,HappyHorse,Seedance 2.0,claim-verification,claimed,Repeated HappyHorse capability claims are broader than what this pack treats as confirmed,Use this row as a review prompt rather than a verdict
+cmp-003,HappyHorse,Seedance 2.0,official-owner-clarity,unclear,This pack does not resolve official HappyHorse ownership or operator identity,Comparison remains constrained by unresolved source gaps
